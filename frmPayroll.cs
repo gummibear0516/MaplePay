@@ -78,6 +78,38 @@ namespace MaplePay
             lblNetPay.Text = netPay.ToString("C2");
         }
 
+        private void btnClear_Click(object sender, EventArgs e)
+        {
+            // Empty the boxes
+            txtHourlyRate.Clear();
+            txtHoursWorked.Clear();
+            txtOvertimeHours.Clear();
+            txtVacationPay.Clear();
+            txtBonuses.Clear();
+            txtTaxableAllowances.Clear();
+            txtRRSP.Clear();
+            txtUnionDues.Clear();
+            txtFederalTax.Clear();
+            txtProvincialTax.Clear();
+
+            // Unselect the dropdowns
+            cboEmployee.SelectedIndex = -1;
+            cboPayFrequency.SelectedIndex = -1;
+
+            // Put the Pay Summary back to zero
+            lblGrossPay.Text = "$0.00";
+            lblCPP.Text = "$0.00";
+            lblEI.Text = "$0.00";
+            lblIncomeTax.Text = "$0.00";
+            lblResultRRSP.Text = "$0.00";
+            lblResultUnionDues.Text = "$0.00";
+            lblTotalDeductions.Text = "$0.00";
+            lblNetPay.Text = "$0.00";
+
+            // Put the cursor back in the first box
+            txtHourlyRate.Focus();
+        }
+
         // Turns the pay frequency choice into the number of pay periods in a year.
         // Gives 0 if nothing is chosen.
         private int GetPayPeriods()
