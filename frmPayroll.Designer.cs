@@ -53,25 +53,25 @@
             lblEmployee = new Label();
             lblPayDetailsTitle = new Label();
             pnlResults = new Panel();
-            lblPaySummaryTitle = new Label();
-            btnCalculate = new Button();
-            btnClear = new Button();
-            label1 = new Label();
-            label2 = new Label();
-            label3 = new Label();
-            label4 = new Label();
-            lblGrossPay = new Label();
-            lblCPP = new Label();
-            lblEI = new Label();
-            lblIncomeTax = new Label();
-            label5 = new Label();
-            label6 = new Label();
-            label7 = new Label();
-            lblResultRRSP = new Label();
-            lblResultUnionDues = new Label();
-            lblResultDeductions = new Label();
-            label8 = new Label();
             lblNetPay = new Label();
+            label8 = new Label();
+            lblResultDeductions = new Label();
+            lblResultUnionDues = new Label();
+            lblResultRRSP = new Label();
+            label7 = new Label();
+            label6 = new Label();
+            label5 = new Label();
+            lblIncomeTax = new Label();
+            lblEI = new Label();
+            lblCPP = new Label();
+            lblGrossPay = new Label();
+            label4 = new Label();
+            label3 = new Label();
+            label2 = new Label();
+            label1 = new Label();
+            btnClear = new Button();
+            btnCalculate = new Button();
+            lblPaySummaryTitle = new Label();
             pnlPayInputs.SuspendLayout();
             pnlResults.SuspendLayout();
             SuspendLayout();
@@ -340,28 +340,153 @@
             pnlResults.Size = new Size(480, 540);
             pnlResults.TabIndex = 3;
             // 
-            // lblPaySummaryTitle
+            // lblNetPay
             // 
-            lblPaySummaryTitle.AutoSize = true;
-            lblPaySummaryTitle.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblPaySummaryTitle.ForeColor = Color.FromArgb(52, 58, 64);
-            lblPaySummaryTitle.Location = new Point(20, 20);
-            lblPaySummaryTitle.Name = "lblPaySummaryTitle";
-            lblPaySummaryTitle.Size = new Size(116, 21);
-            lblPaySummaryTitle.TabIndex = 0;
-            lblPaySummaryTitle.Text = "Pay Summary";
+            lblNetPay.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
+            lblNetPay.ForeColor = Color.FromArgb(112, 38, 51);
+            lblNetPay.Location = new Point(300, 380);
+            lblNetPay.Name = "lblNetPay";
+            lblNetPay.Size = new Size(160, 30);
+            lblNetPay.TabIndex = 18;
+            lblNetPay.Text = "$0.00";
+            lblNetPay.TextAlign = ContentAlignment.TopRight;
             // 
-            // btnCalculate
+            // label8
             // 
-            btnCalculate.BackColor = Color.FromArgb(112, 38, 51);
-            btnCalculate.FlatStyle = FlatStyle.Flat;
-            btnCalculate.ForeColor = Color.White;
-            btnCalculate.Location = new Point(20, 470);
-            btnCalculate.Name = "btnCalculate";
-            btnCalculate.Size = new Size(200, 45);
-            btnCalculate.TabIndex = 1;
-            btnCalculate.Text = "Calculate";
-            btnCalculate.UseVisualStyleBackColor = false;
+            label8.AutoSize = true;
+            label8.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
+            label8.Location = new Point(20, 380);
+            label8.Name = "label8";
+            label8.Size = new Size(70, 21);
+            label8.TabIndex = 17;
+            label8.Text = "Net Pay";
+            // 
+            // lblResultDeductions
+            // 
+            lblResultDeductions.Location = new Point(300, 310);
+            lblResultDeductions.Name = "lblResultDeductions";
+            lblResultDeductions.Size = new Size(160, 25);
+            lblResultDeductions.TabIndex = 16;
+            lblResultDeductions.Text = "$0.00";
+            lblResultDeductions.TextAlign = ContentAlignment.TopRight;
+            // 
+            // lblResultUnionDues
+            // 
+            lblResultUnionDues.Location = new Point(300, 270);
+            lblResultUnionDues.Name = "lblResultUnionDues";
+            lblResultUnionDues.Size = new Size(160, 25);
+            lblResultUnionDues.TabIndex = 15;
+            lblResultUnionDues.Text = "$0.00";
+            lblResultUnionDues.TextAlign = ContentAlignment.TopRight;
+            // 
+            // lblResultRRSP
+            // 
+            lblResultRRSP.Location = new Point(300, 230);
+            lblResultRRSP.Name = "lblResultRRSP";
+            lblResultRRSP.Size = new Size(160, 25);
+            lblResultRRSP.TabIndex = 14;
+            lblResultRRSP.Text = "$0.00";
+            lblResultRRSP.TextAlign = ContentAlignment.TopRight;
+            // 
+            // label7
+            // 
+            label7.AutoSize = true;
+            label7.Location = new Point(20, 310);
+            label7.Name = "label7";
+            label7.Size = new Size(96, 15);
+            label7.TabIndex = 13;
+            label7.Text = "Total Deductions";
+            // 
+            // label6
+            // 
+            label6.AutoSize = true;
+            label6.Location = new Point(20, 270);
+            label6.Name = "label6";
+            label6.Size = new Size(68, 15);
+            label6.TabIndex = 12;
+            label6.Text = "Union Dues";
+            // 
+            // label5
+            // 
+            label5.AutoSize = true;
+            label5.Location = new Point(20, 230);
+            label5.Name = "label5";
+            label5.Size = new Size(34, 15);
+            label5.TabIndex = 11;
+            label5.Text = "RRSP";
+            // 
+            // lblIncomeTax
+            // 
+            lblIncomeTax.Location = new Point(300, 190);
+            lblIncomeTax.Name = "lblIncomeTax";
+            lblIncomeTax.Size = new Size(160, 25);
+            lblIncomeTax.TabIndex = 10;
+            lblIncomeTax.Text = "$0.00";
+            lblIncomeTax.TextAlign = ContentAlignment.TopRight;
+            // 
+            // lblEI
+            // 
+            lblEI.Location = new Point(300, 150);
+            lblEI.Name = "lblEI";
+            lblEI.Size = new Size(160, 25);
+            lblEI.TabIndex = 9;
+            lblEI.Text = "$0.00";
+            lblEI.TextAlign = ContentAlignment.TopRight;
+            // 
+            // lblCPP
+            // 
+            lblCPP.Location = new Point(300, 110);
+            lblCPP.Name = "lblCPP";
+            lblCPP.Size = new Size(160, 25);
+            lblCPP.TabIndex = 8;
+            lblCPP.Text = "$0.00";
+            lblCPP.TextAlign = ContentAlignment.TopRight;
+            // 
+            // lblGrossPay
+            // 
+            lblGrossPay.Location = new Point(300, 70);
+            lblGrossPay.Name = "lblGrossPay";
+            lblGrossPay.Size = new Size(160, 25);
+            lblGrossPay.TabIndex = 7;
+            lblGrossPay.Text = "$0.00";
+            lblGrossPay.TextAlign = ContentAlignment.TopRight;
+            // 
+            // label4
+            // 
+            label4.AutoSize = true;
+            label4.Location = new Point(20, 190);
+            label4.Name = "label4";
+            label4.Size = new Size(67, 15);
+            label4.TabIndex = 6;
+            label4.Text = "Income Tax";
+            // 
+            // label3
+            // 
+            label3.AutoSize = true;
+            label3.Location = new Point(20, 150);
+            label3.Name = "label3";
+            label3.Size = new Size(16, 15);
+            label3.TabIndex = 5;
+            label3.Text = "EI";
+            label3.Click += label3_Click;
+            // 
+            // label2
+            // 
+            label2.AutoSize = true;
+            label2.Location = new Point(20, 110);
+            label2.Name = "label2";
+            label2.Size = new Size(29, 15);
+            label2.TabIndex = 4;
+            label2.Text = "CPP";
+            // 
+            // label1
+            // 
+            label1.AutoSize = true;
+            label1.Location = new Point(20, 70);
+            label1.Name = "label1";
+            label1.Size = new Size(58, 15);
+            label1.TabIndex = 3;
+            label1.Text = "Gross Pay";
             // 
             // btnClear
             // 
@@ -375,153 +500,29 @@
             btnClear.Text = "Clear";
             btnClear.UseVisualStyleBackColor = false;
             // 
-            // label1
+            // btnCalculate
             // 
-            label1.AutoSize = true;
-            label1.Location = new Point(20, 70);
-            label1.Name = "label1";
-            label1.Size = new Size(58, 15);
-            label1.TabIndex = 3;
-            label1.Text = "Gross Pay";
+            btnCalculate.BackColor = Color.FromArgb(112, 38, 51);
+            btnCalculate.FlatStyle = FlatStyle.Flat;
+            btnCalculate.ForeColor = Color.White;
+            btnCalculate.Location = new Point(20, 470);
+            btnCalculate.Name = "btnCalculate";
+            btnCalculate.Size = new Size(200, 45);
+            btnCalculate.TabIndex = 1;
+            btnCalculate.Text = "Calculate";
+            btnCalculate.UseVisualStyleBackColor = false;
+            btnCalculate.Click += btnCalculate_Click;
             // 
-            // label2
+            // lblPaySummaryTitle
             // 
-            label2.AutoSize = true;
-            label2.Location = new Point(20, 110);
-            label2.Name = "label2";
-            label2.Size = new Size(29, 15);
-            label2.TabIndex = 4;
-            label2.Text = "CPP";
-            // 
-            // label3
-            // 
-            label3.AutoSize = true;
-            label3.Location = new Point(20, 150);
-            label3.Name = "label3";
-            label3.Size = new Size(16, 15);
-            label3.TabIndex = 5;
-            label3.Text = "EI";
-            label3.Click += label3_Click;
-            // 
-            // label4
-            // 
-            label4.AutoSize = true;
-            label4.Location = new Point(20, 190);
-            label4.Name = "label4";
-            label4.Size = new Size(67, 15);
-            label4.TabIndex = 6;
-            label4.Text = "Income Tax";
-            // 
-            // lblGrossPay
-            // 
-            lblGrossPay.Location = new Point(300, 70);
-            lblGrossPay.Name = "lblGrossPay";
-            lblGrossPay.Size = new Size(160, 25);
-            lblGrossPay.TabIndex = 7;
-            lblGrossPay.Text = "$0.00";
-            lblGrossPay.TextAlign = ContentAlignment.TopRight;
-            // 
-            // lblCPP
-            // 
-            lblCPP.Location = new Point(300, 110);
-            lblCPP.Name = "lblCPP";
-            lblCPP.Size = new Size(160, 25);
-            lblCPP.TabIndex = 8;
-            lblCPP.Text = "$0.00";
-            lblCPP.TextAlign = ContentAlignment.TopRight;
-            // 
-            // lblEI
-            // 
-            lblEI.Location = new Point(300, 150);
-            lblEI.Name = "lblEI";
-            lblEI.Size = new Size(160, 25);
-            lblEI.TabIndex = 9;
-            lblEI.Text = "$0.00";
-            lblEI.TextAlign = ContentAlignment.TopRight;
-            // 
-            // lblIncomeTax
-            // 
-            lblIncomeTax.Location = new Point(300, 190);
-            lblIncomeTax.Name = "lblIncomeTax";
-            lblIncomeTax.Size = new Size(160, 25);
-            lblIncomeTax.TabIndex = 10;
-            lblIncomeTax.Text = "$0.00";
-            lblIncomeTax.TextAlign = ContentAlignment.TopRight;
-            // 
-            // label5
-            // 
-            label5.AutoSize = true;
-            label5.Location = new Point(20, 230);
-            label5.Name = "label5";
-            label5.Size = new Size(34, 15);
-            label5.TabIndex = 11;
-            label5.Text = "RRSP";
-            // 
-            // label6
-            // 
-            label6.AutoSize = true;
-            label6.Location = new Point(20, 270);
-            label6.Name = "label6";
-            label6.Size = new Size(68, 15);
-            label6.TabIndex = 12;
-            label6.Text = "Union Dues";
-            // 
-            // label7
-            // 
-            label7.AutoSize = true;
-            label7.Location = new Point(20, 310);
-            label7.Name = "label7";
-            label7.Size = new Size(96, 15);
-            label7.TabIndex = 13;
-            label7.Text = "Total Deductions";
-            // 
-            // lblResultRRSP
-            // 
-            lblResultRRSP.Location = new Point(300, 230);
-            lblResultRRSP.Name = "lblResultRRSP";
-            lblResultRRSP.Size = new Size(160, 25);
-            lblResultRRSP.TabIndex = 14;
-            lblResultRRSP.Text = "$0.00";
-            lblResultRRSP.TextAlign = ContentAlignment.TopRight;
-            // 
-            // lblResultUnionDues
-            // 
-            lblResultUnionDues.Location = new Point(300, 270);
-            lblResultUnionDues.Name = "lblResultUnionDues";
-            lblResultUnionDues.Size = new Size(160, 25);
-            lblResultUnionDues.TabIndex = 15;
-            lblResultUnionDues.Text = "$0.00";
-            lblResultUnionDues.TextAlign = ContentAlignment.TopRight;
-            // 
-            // lblResultDeductions
-            // 
-            lblResultDeductions.Location = new Point(300, 310);
-            lblResultDeductions.Name = "lblResultDeductions";
-            lblResultDeductions.Size = new Size(160, 25);
-            lblResultDeductions.TabIndex = 16;
-            lblResultDeductions.Text = "$0.00";
-            lblResultDeductions.TextAlign = ContentAlignment.TopRight;
-            // 
-            // label8
-            // 
-            label8.AutoSize = true;
-            label8.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
-            label8.Location = new Point(20, 380);
-            label8.Name = "label8";
-            label8.Size = new Size(70, 21);
-            label8.TabIndex = 17;
-            label8.Text = "Net Pay";
-            // 
-            // lblNetPay
-            // 
-            lblNetPay.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
-            lblNetPay.ForeColor = Color.FromArgb(112, 38, 51);
-            lblNetPay.Location = new Point(300, 380);
-            lblNetPay.Name = "lblNetPay";
-            lblNetPay.Size = new Size(160, 30);
-            lblNetPay.TabIndex = 18;
-            lblNetPay.Text = "$0.00";
-            lblNetPay.TextAlign = ContentAlignment.TopRight;
+            lblPaySummaryTitle.AutoSize = true;
+            lblPaySummaryTitle.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblPaySummaryTitle.ForeColor = Color.FromArgb(52, 58, 64);
+            lblPaySummaryTitle.Location = new Point(20, 20);
+            lblPaySummaryTitle.Name = "lblPaySummaryTitle";
+            lblPaySummaryTitle.Size = new Size(116, 21);
+            lblPaySummaryTitle.TabIndex = 0;
+            lblPaySummaryTitle.Text = "Pay Summary";
             // 
             // frmPayroll
             // 
