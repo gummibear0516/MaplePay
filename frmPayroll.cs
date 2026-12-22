@@ -10,6 +10,11 @@ namespace MaplePay
 {
     public partial class frmPayroll : Form
     {
+        // Rates from your Excel sheet. Change them here when they change each year.
+        private const decimal CppRate = 0.0595m;
+        private const decimal CppYearlyExemption = 3500m;
+        private const decimal EiRate = 0.0164m;
+
         public frmPayroll()
         {
             InitializeComponent();
@@ -22,6 +27,14 @@ namespace MaplePay
 
         private void btnCalculate_Click(object sender, EventArgs e)
         {
+            // We need the pay frequency to work out CPP
+            int payPeriods = GetPayPeriods();
+            if (payPeriods == 0)
+            {
+                MessageBox.Show("Please choose a pay frequency first.", "MaplePay");
+                return;
+            }
+
             // Read the numbers from the boxes (an empty box counts as 0)
             decimal hourlyRate = GetAmount(txtHourlyRate);
             decimal hoursWorked = GetAmount(txtHoursWorked);
@@ -30,13 +43,37 @@ namespace MaplePay
             decimal bonuses = GetAmount(txtBonuses);
             decimal taxableAllowances = GetAmount(txtTaxableAllowances);
 
-            // Same steps as your Excel sheet
+            // Gross pay (same steps as your Excel sheet)
             decimal regularPay = hourlyRate * hoursWorked;
             decimal overtimePay = hourlyRate * 1.5m * overtimeHours;
             decimal grossPay = regularPay + overtimePay + vacationPay + bonuses + taxableAllowances;
 
-            // Show the answer on the screen
+            // CPP: take off the exemption for one pay period, then apply the rate
+            decimal exemptionPerPeriod = CppYearlyExemption / payPeriods;
+            decimal cppEarnings = Math.Max(0m, grossPay - exemptionPerPeriod);
+            decimal cpp = Math.Round(cppEarnings * CppRate, 2, MidpointRounding.AwayFromZero);
+
+            // EI: insurable earnings (same as gross pay here) times the EI rate
+            decimal ei = Math.Round(grossPay * EiRate, 2, MidpointRounding.AwayFromZero);
+
+            // Show the answers on the screen
             lblGrossPay.Text = grossPay.ToString("C2");
+            lblCPP.Text = cpp.ToString("C2");
+            lblEI.Text = ei.ToString("C2");
+        }
+
+        // Turns the pay frequency choice into the number of pay periods in a year.
+        // Gives 0 if nothing is chosen.
+        private int GetPayPeriods()
+        {
+            switch (cboPayFrequency.Text)
+            {
+                case "Weekly": return 52;
+                case "Bi-Weekly": return 26;
+                case "Semi-Monthly": return 24;
+                case "Monthly": return 12;
+                default: return 0;
+            }
         }
 
         // Turns the text in a box into a number. If it is empty or not a number, gives 0.
