@@ -31,6 +31,10 @@
             lblPayrollTitle = new Label();
             lblPayrollSubtitle = new Label();
             pnlPayInputs = new Panel();
+            txtProvincialTax = new TextBox();
+            txtFederalTax = new TextBox();
+            lblProvincialTax = new Label();
+            lblFederalTax = new Label();
             txtUnionDues = new TextBox();
             lblUnionDues = new Label();
             txtRRSP = new TextBox();
@@ -55,7 +59,7 @@
             pnlResults = new Panel();
             lblNetPay = new Label();
             label8 = new Label();
-            lblResultDeductions = new Label();
+            lblTotalDeductions = new Label();
             lblResultUnionDues = new Label();
             lblResultRRSP = new Label();
             label7 = new Label();
@@ -100,6 +104,10 @@
             // pnlPayInputs
             // 
             pnlPayInputs.BackColor = Color.White;
+            pnlPayInputs.Controls.Add(txtProvincialTax);
+            pnlPayInputs.Controls.Add(txtFederalTax);
+            pnlPayInputs.Controls.Add(lblProvincialTax);
+            pnlPayInputs.Controls.Add(lblFederalTax);
             pnlPayInputs.Controls.Add(txtUnionDues);
             pnlPayInputs.Controls.Add(lblUnionDues);
             pnlPayInputs.Controls.Add(txtRRSP);
@@ -121,11 +129,43 @@
             pnlPayInputs.Controls.Add(cboEmployee);
             pnlPayInputs.Controls.Add(lblEmployee);
             pnlPayInputs.Controls.Add(lblPayDetailsTitle);
-            pnlPayInputs.Location = new Point(26, 82);
+            pnlPayInputs.Location = new Point(30, 110);
             pnlPayInputs.Margin = new Padding(3, 2, 3, 2);
             pnlPayInputs.Name = "pnlPayInputs";
-            pnlPayInputs.Size = new Size(455, 405);
+            pnlPayInputs.Size = new Size(520, 600);
             pnlPayInputs.TabIndex = 2;
+            // 
+            // txtProvincialTax
+            // 
+            txtProvincialTax.Location = new Point(166, 408);
+            txtProvincialTax.Name = "txtProvincialTax";
+            txtProvincialTax.Size = new Size(132, 23);
+            txtProvincialTax.TabIndex = 24;
+            // 
+            // txtFederalTax
+            // 
+            txtFederalTax.Location = new Point(18, 408);
+            txtFederalTax.Name = "txtFederalTax";
+            txtFederalTax.Size = new Size(132, 23);
+            txtFederalTax.TabIndex = 23;
+            // 
+            // lblProvincialTax
+            // 
+            lblProvincialTax.AutoSize = true;
+            lblProvincialTax.Location = new Point(166, 390);
+            lblProvincialTax.Name = "lblProvincialTax";
+            lblProvincialTax.Size = new Size(96, 15);
+            lblProvincialTax.TabIndex = 22;
+            lblProvincialTax.Text = "Provincial Tax ($)";
+            // 
+            // lblFederalTax
+            // 
+            lblFederalTax.AutoSize = true;
+            lblFederalTax.Location = new Point(18, 390);
+            lblFederalTax.Name = "lblFederalTax";
+            lblFederalTax.Size = new Size(82, 15);
+            lblFederalTax.TabIndex = 21;
+            lblFederalTax.Text = "Federal Tax ($)";
             // 
             // txtUnionDues
             // 
@@ -318,7 +358,7 @@
             pnlResults.BackColor = Color.White;
             pnlResults.Controls.Add(lblNetPay);
             pnlResults.Controls.Add(label8);
-            pnlResults.Controls.Add(lblResultDeductions);
+            pnlResults.Controls.Add(lblTotalDeductions);
             pnlResults.Controls.Add(lblResultUnionDues);
             pnlResults.Controls.Add(lblResultRRSP);
             pnlResults.Controls.Add(label7);
@@ -335,9 +375,9 @@
             pnlResults.Controls.Add(btnClear);
             pnlResults.Controls.Add(btnCalculate);
             pnlResults.Controls.Add(lblPaySummaryTitle);
-            pnlResults.Location = new Point(504, 82);
+            pnlResults.Location = new Point(580, 110);
             pnlResults.Name = "pnlResults";
-            pnlResults.Size = new Size(480, 540);
+            pnlResults.Size = new Size(480, 600);
             pnlResults.TabIndex = 3;
             // 
             // lblNetPay
@@ -361,14 +401,14 @@
             label8.TabIndex = 17;
             label8.Text = "Net Pay";
             // 
-            // lblResultDeductions
+            // lblTotalDeductions
             // 
-            lblResultDeductions.Location = new Point(300, 310);
-            lblResultDeductions.Name = "lblResultDeductions";
-            lblResultDeductions.Size = new Size(160, 25);
-            lblResultDeductions.TabIndex = 16;
-            lblResultDeductions.Text = "$0.00";
-            lblResultDeductions.TextAlign = ContentAlignment.TopRight;
+            lblTotalDeductions.Location = new Point(300, 310);
+            lblTotalDeductions.Name = "lblTotalDeductions";
+            lblTotalDeductions.Size = new Size(160, 25);
+            lblTotalDeductions.TabIndex = 16;
+            lblTotalDeductions.Text = "$0.00";
+            lblTotalDeductions.TextAlign = ContentAlignment.TopRight;
             // 
             // lblResultUnionDues
             // 
@@ -493,7 +533,7 @@
             btnClear.BackColor = Color.FromArgb(108, 117, 125);
             btnClear.FlatStyle = FlatStyle.Flat;
             btnClear.ForeColor = Color.White;
-            btnClear.Location = new Point(240, 470);
+            btnClear.Location = new Point(240, 530);
             btnClear.Name = "btnClear";
             btnClear.Size = new Size(120, 45);
             btnClear.TabIndex = 2;
@@ -505,7 +545,7 @@
             btnCalculate.BackColor = Color.FromArgb(112, 38, 51);
             btnCalculate.FlatStyle = FlatStyle.Flat;
             btnCalculate.ForeColor = Color.White;
-            btnCalculate.Location = new Point(20, 470);
+            btnCalculate.Location = new Point(20, 530);
             btnCalculate.Name = "btnCalculate";
             btnCalculate.Size = new Size(200, 45);
             btnCalculate.TabIndex = 1;
@@ -531,7 +571,7 @@
             BackColor = Color.GhostWhite;
             BackgroundImage = Properties.Resources.maple_falling_leaves;
             BackgroundImageLayout = ImageLayout.Zoom;
-            ClientSize = new Size(1084, 661);
+            ClientSize = new Size(1084, 741);
             Controls.Add(pnlResults);
             Controls.Add(pnlPayInputs);
             Controls.Add(lblPayrollSubtitle);
@@ -588,12 +628,16 @@
         private Label lblCPP;
         private Label lblGrossPay;
         private Label label5;
-        private Label lblResultDeductions;
+        private Label lblTotalDeductions;
         private Label lblResultUnionDues;
         private Label lblResultRRSP;
         private Label label7;
         private Label label6;
         private Label lblNetPay;
         private Label label8;
+        private TextBox txtProvincialTax;
+        private TextBox txtFederalTax;
+        private Label lblProvincialTax;
+        private Label lblFederalTax;
     }
 }

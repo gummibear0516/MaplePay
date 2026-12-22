@@ -42,6 +42,10 @@ namespace MaplePay
             decimal vacationPay = GetAmount(txtVacationPay);
             decimal bonuses = GetAmount(txtBonuses);
             decimal taxableAllowances = GetAmount(txtTaxableAllowances);
+            decimal rrsp = GetAmount(txtRRSP);
+            decimal unionDues = GetAmount(txtUnionDues);
+            decimal federalTax = GetAmount(txtFederalTax);
+            decimal provincialTax = GetAmount(txtProvincialTax);
 
             // Gross pay (same steps as your Excel sheet)
             decimal regularPay = hourlyRate * hoursWorked;
@@ -56,10 +60,22 @@ namespace MaplePay
             // EI: insurable earnings (same as gross pay here) times the EI rate
             decimal ei = Math.Round(grossPay * EiRate, 2, MidpointRounding.AwayFromZero);
 
+            // Income tax is typed in (like your Excel sheet): federal plus provincial
+            decimal incomeTax = federalTax + provincialTax;
+
+            // Total deductions and net pay
+            decimal totalDeductions = cpp + ei + incomeTax + rrsp + unionDues;
+            decimal netPay = grossPay - totalDeductions;
+
             // Show the answers on the screen
             lblGrossPay.Text = grossPay.ToString("C2");
             lblCPP.Text = cpp.ToString("C2");
             lblEI.Text = ei.ToString("C2");
+            lblIncomeTax.Text = incomeTax.ToString("C2");
+            lblResultRRSP.Text = rrsp.ToString("C2");
+            lblResultUnionDues.Text = unionDues.ToString("C2");
+            lblTotalDeductions.Text = totalDeductions.ToString("C2");
+            lblNetPay.Text = netPay.ToString("C2");
         }
 
         // Turns the pay frequency choice into the number of pay periods in a year.
