@@ -81,8 +81,9 @@
             pnlSidebar.Dock = DockStyle.Left;
             pnlSidebar.Font = new Font("Segoe UI", 10.2F, FontStyle.Regular, GraphicsUnit.Point, 0);
             pnlSidebar.Location = new Point(0, 0);
+            pnlSidebar.Margin = new Padding(3, 2, 3, 2);
             pnlSidebar.Name = "pnlSidebar";
-            pnlSidebar.Size = new Size(220, 653);
+            pnlSidebar.Size = new Size(232, 741);
             pnlSidebar.TabIndex = 0;
             // 
             // picLogo
@@ -91,8 +92,9 @@
             picLogo.BackColor = Color.White;
             picLogo.Image = Properties.Resources.maplepay_logo_color;
             picLogo.Location = new Point(0, 0);
+            picLogo.Margin = new Padding(3, 2, 3, 2);
             picLogo.Name = "picLogo";
-            picLogo.Size = new Size(220, 87);
+            picLogo.Size = new Size(232, 64);
             picLogo.SizeMode = PictureBoxSizeMode.Zoom;
             picLogo.TabIndex = 9;
             picLogo.TabStop = false;
@@ -106,9 +108,10 @@
             btnSettings.ForeColor = Color.FromArgb(112, 38, 51);
             btnSettings.Image = (Image)resources.GetObject("btnSettings.Image");
             btnSettings.ImageAlign = ContentAlignment.MiddleLeft;
-            btnSettings.Location = new Point(20, 299);
+            btnSettings.Location = new Point(18, 224);
+            btnSettings.Margin = new Padding(3, 2, 3, 2);
             btnSettings.Name = "btnSettings";
-            btnSettings.Size = new Size(180, 45);
+            btnSettings.Size = new Size(198, 34);
             btnSettings.TabIndex = 4;
             btnSettings.Text = "Settings";
             btnSettings.TextAlign = ContentAlignment.MiddleLeft;
@@ -124,9 +127,10 @@
             btnReports.ForeColor = Color.FromArgb(112, 38, 51);
             btnReports.Image = (Image)resources.GetObject("btnReports.Image");
             btnReports.ImageAlign = ContentAlignment.MiddleLeft;
-            btnReports.Location = new Point(20, 244);
+            btnReports.Location = new Point(18, 183);
+            btnReports.Margin = new Padding(3, 2, 3, 2);
             btnReports.Name = "btnReports";
-            btnReports.Size = new Size(180, 45);
+            btnReports.Size = new Size(198, 34);
             btnReports.TabIndex = 3;
             btnReports.Text = "Payroll Reports";
             btnReports.TextAlign = ContentAlignment.MiddleLeft;
@@ -142,9 +146,10 @@
             btnPayroll.ForeColor = Color.FromArgb(112, 38, 51);
             btnPayroll.Image = (Image)resources.GetObject("btnPayroll.Image");
             btnPayroll.ImageAlign = ContentAlignment.MiddleLeft;
-            btnPayroll.Location = new Point(20, 189);
+            btnPayroll.Location = new Point(18, 142);
+            btnPayroll.Margin = new Padding(3, 2, 3, 2);
             btnPayroll.Name = "btnPayroll";
-            btnPayroll.Size = new Size(180, 45);
+            btnPayroll.Size = new Size(198, 34);
             btnPayroll.TabIndex = 2;
             btnPayroll.Text = "Employee Payroll";
             btnPayroll.TextAlign = ContentAlignment.MiddleLeft;
@@ -161,9 +166,10 @@
             btnDashboard.ForeColor = Color.FromArgb(112, 38, 51);
             btnDashboard.Image = (Image)resources.GetObject("btnDashboard.Image");
             btnDashboard.ImageAlign = ContentAlignment.MiddleLeft;
-            btnDashboard.Location = new Point(20, 134);
+            btnDashboard.Location = new Point(18, 100);
+            btnDashboard.Margin = new Padding(3, 2, 3, 2);
             btnDashboard.Name = "btnDashboard";
-            btnDashboard.Size = new Size(180, 45);
+            btnDashboard.Size = new Size(198, 34);
             btnDashboard.TabIndex = 1;
             btnDashboard.Text = "Dashboard";
             btnDashboard.TextAlign = ContentAlignment.MiddleLeft;
@@ -185,19 +191,21 @@
             pnlMain.Controls.Add(lblWelcome);
             pnlMain.Controls.Add(lblDashboardTitle);
             pnlMain.Dock = DockStyle.Fill;
-            pnlMain.Location = new Point(220, 0);
+            pnlMain.Location = new Point(232, 0);
+            pnlMain.Margin = new Padding(3, 2, 3, 2);
             pnlMain.Name = "pnlMain";
-            pnlMain.Size = new Size(862, 653);
+            pnlMain.Size = new Size(852, 741);
             pnlMain.TabIndex = 1;
             // 
             // lblFooter
             // 
+            lblFooter.Anchor = AnchorStyles.Bottom | AnchorStyles.Right;
             lblFooter.AutoSize = true;
             lblFooter.BackColor = Color.Transparent;
             lblFooter.ForeColor = Color.FromArgb(52, 58, 64);
-            lblFooter.Location = new Point(30, 625);
+            lblFooter.Location = new Point(628, 717);
             lblFooter.Name = "lblFooter";
-            lblFooter.Size = new Size(245, 20);
+            lblFooter.Size = new Size(196, 15);
             lblFooter.TabIndex = 8;
             lblFooter.Text = "MaplePay Payroll Calculator © 2026";
             // 
@@ -205,6 +213,7 @@
             // 
             dgvRecentActivity.AllowUserToAddRows = false;
             dgvRecentActivity.AllowUserToDeleteRows = false;
+            dgvRecentActivity.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             dgvRecentActivity.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
             dgvRecentActivity.BackgroundColor = SystemColors.ButtonHighlight;
             dgvRecentActivity.BorderStyle = BorderStyle.None;
@@ -230,12 +239,13 @@
             dgvRecentActivity.DefaultCellStyle = dataGridViewCellStyle2;
             dgvRecentActivity.EnableHeadersVisualStyles = false;
             dgvRecentActivity.GridColor = Color.FromArgb(248, 220, 231);
-            dgvRecentActivity.Location = new Point(30, 460);
+            dgvRecentActivity.Location = new Point(26, 379);
+            dgvRecentActivity.Margin = new Padding(3, 2, 3, 2);
             dgvRecentActivity.Name = "dgvRecentActivity";
             dgvRecentActivity.ReadOnly = true;
             dgvRecentActivity.RowHeadersVisible = false;
             dgvRecentActivity.RowHeadersWidth = 51;
-            dgvRecentActivity.Size = new Size(720, 150);
+            dgvRecentActivity.Size = new Size(798, 336);
             dgvRecentActivity.TabIndex = 7;
             // 
             // colPayrollDate
@@ -275,13 +285,14 @@
             // 
             // lblRecentActivity
             // 
+            lblRecentActivity.Anchor = AnchorStyles.Top | AnchorStyles.Right;
             lblRecentActivity.AutoSize = true;
             lblRecentActivity.BackColor = Color.Transparent;
             lblRecentActivity.Font = new Font("Segoe UI", 13.8F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblRecentActivity.ForeColor = Color.FromArgb(52, 58, 64);
-            lblRecentActivity.Location = new Point(30, 426);
+            lblRecentActivity.Location = new Point(26, 352);
             lblRecentActivity.Name = "lblRecentActivity";
-            lblRecentActivity.Size = new Size(255, 31);
+            lblRecentActivity.Size = new Size(210, 25);
             lblRecentActivity.TabIndex = 6;
             lblRecentActivity.Text = "Recent Payroll Activity";
             // 
@@ -290,9 +301,10 @@
             pnlPayrollPeriod.BackColor = Color.White;
             pnlPayrollPeriod.Controls.Add(lblPayrollPeriodValue);
             pnlPayrollPeriod.Controls.Add(lblPayrollPeriodTitle);
-            pnlPayrollPeriod.Location = new Point(30, 281);
+            pnlPayrollPeriod.Location = new Point(26, 211);
+            pnlPayrollPeriod.Margin = new Padding(3, 2, 3, 2);
             pnlPayrollPeriod.Name = "pnlPayrollPeriod";
-            pnlPayrollPeriod.Size = new Size(220, 120);
+            pnlPayrollPeriod.Size = new Size(192, 90);
             pnlPayrollPeriod.TabIndex = 5;
             // 
             // lblPayrollPeriodValue
@@ -301,9 +313,9 @@
             lblPayrollPeriodValue.BackColor = Color.Transparent;
             lblPayrollPeriodValue.Font = new Font("Segoe UI", 13.8F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblPayrollPeriodValue.ForeColor = Color.FromArgb(181, 31, 50);
-            lblPayrollPeriodValue.Location = new Point(15, 50);
+            lblPayrollPeriodValue.Location = new Point(13, 38);
             lblPayrollPeriodValue.Name = "lblPayrollPeriodValue";
-            lblPayrollPeriodValue.Size = new Size(95, 62);
+            lblPayrollPeriodValue.Size = new Size(79, 50);
             lblPayrollPeriodValue.TabIndex = 2;
             lblPayrollPeriodValue.Text = "\r\nNot Set";
             // 
@@ -313,9 +325,9 @@
             lblPayrollPeriodTitle.BackColor = Color.Transparent;
             lblPayrollPeriodTitle.Font = new Font("Segoe UI", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblPayrollPeriodTitle.ForeColor = Color.FromArgb(52, 58, 64);
-            lblPayrollPeriodTitle.Location = new Point(15, 15);
+            lblPayrollPeriodTitle.Location = new Point(13, 11);
             lblPayrollPeriodTitle.Name = "lblPayrollPeriodTitle";
-            lblPayrollPeriodTitle.Size = new Size(187, 23);
+            lblPayrollPeriodTitle.Size = new Size(160, 19);
             lblPayrollPeriodTitle.TabIndex = 0;
             lblPayrollPeriodTitle.Text = "Current Payroll Period";
             // 
@@ -324,9 +336,10 @@
             pnlNetPayroll.BackColor = Color.White;
             pnlNetPayroll.Controls.Add(lblNetPayrollValue);
             pnlNetPayroll.Controls.Add(lblNetPayrollTitle);
-            pnlNetPayroll.Location = new Point(510, 130);
+            pnlNetPayroll.Location = new Point(446, 98);
+            pnlNetPayroll.Margin = new Padding(3, 2, 3, 2);
             pnlNetPayroll.Name = "pnlNetPayroll";
-            pnlNetPayroll.Size = new Size(220, 120);
+            pnlNetPayroll.Size = new Size(192, 90);
             pnlNetPayroll.TabIndex = 4;
             // 
             // lblNetPayrollValue
@@ -335,9 +348,9 @@
             lblNetPayrollValue.BackColor = Color.Transparent;
             lblNetPayrollValue.Font = new Font("Segoe UI", 25.8000011F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblNetPayrollValue.ForeColor = Color.FromArgb(181, 31, 50);
-            lblNetPayrollValue.Location = new Point(15, 45);
+            lblNetPayrollValue.Location = new Point(13, 34);
             lblNetPayrollValue.Name = "lblNetPayrollValue";
-            lblNetPayrollValue.Size = new Size(137, 60);
+            lblNetPayrollValue.Size = new Size(109, 47);
             lblNetPayrollValue.TabIndex = 1;
             lblNetPayrollValue.Text = "$0.00";
             // 
@@ -347,9 +360,9 @@
             lblNetPayrollTitle.BackColor = Color.Transparent;
             lblNetPayrollTitle.Font = new Font("Segoe UI", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblNetPayrollTitle.ForeColor = Color.FromArgb(52, 58, 64);
-            lblNetPayrollTitle.Location = new Point(15, 15);
+            lblNetPayrollTitle.Location = new Point(13, 11);
             lblNetPayrollTitle.Name = "lblNetPayrollTitle";
-            lblNetPayrollTitle.Size = new Size(143, 23);
+            lblNetPayrollTitle.Size = new Size(122, 19);
             lblNetPayrollTitle.TabIndex = 0;
             lblNetPayrollTitle.Text = "Total Net Payroll";
             // 
@@ -358,9 +371,10 @@
             pnlGrossPayroll.BackColor = Color.White;
             pnlGrossPayroll.Controls.Add(lblGrossPayrollValue);
             pnlGrossPayroll.Controls.Add(lblGrossPayrollTitle);
-            pnlGrossPayroll.Location = new Point(270, 130);
+            pnlGrossPayroll.Location = new Point(236, 98);
+            pnlGrossPayroll.Margin = new Padding(3, 2, 3, 2);
             pnlGrossPayroll.Name = "pnlGrossPayroll";
-            pnlGrossPayroll.Size = new Size(220, 120);
+            pnlGrossPayroll.Size = new Size(192, 90);
             pnlGrossPayroll.TabIndex = 3;
             // 
             // lblGrossPayrollValue
@@ -369,9 +383,9 @@
             lblGrossPayrollValue.BackColor = Color.Transparent;
             lblGrossPayrollValue.Font = new Font("Segoe UI", 25.8000011F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblGrossPayrollValue.ForeColor = Color.FromArgb(181, 31, 50);
-            lblGrossPayrollValue.Location = new Point(15, 45);
+            lblGrossPayrollValue.Location = new Point(13, 34);
             lblGrossPayrollValue.Name = "lblGrossPayrollValue";
-            lblGrossPayrollValue.Size = new Size(137, 60);
+            lblGrossPayrollValue.Size = new Size(109, 47);
             lblGrossPayrollValue.TabIndex = 1;
             lblGrossPayrollValue.Text = "$0.00";
             // 
@@ -381,9 +395,9 @@
             lblGrossPayrollTitle.BackColor = Color.Transparent;
             lblGrossPayrollTitle.Font = new Font("Segoe UI", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblGrossPayrollTitle.ForeColor = Color.FromArgb(52, 58, 64);
-            lblGrossPayrollTitle.Location = new Point(15, 15);
+            lblGrossPayrollTitle.Location = new Point(13, 11);
             lblGrossPayrollTitle.Name = "lblGrossPayrollTitle";
-            lblGrossPayrollTitle.Size = new Size(157, 23);
+            lblGrossPayrollTitle.Size = new Size(135, 19);
             lblGrossPayrollTitle.TabIndex = 0;
             lblGrossPayrollTitle.Text = "Total Gross Payroll";
             // 
@@ -392,9 +406,10 @@
             pnlTotalEmployees.BackColor = Color.White;
             pnlTotalEmployees.Controls.Add(lblTotalEmployeesValue);
             pnlTotalEmployees.Controls.Add(lblTotalEmployeesTitle);
-            pnlTotalEmployees.Location = new Point(30, 130);
+            pnlTotalEmployees.Location = new Point(26, 98);
+            pnlTotalEmployees.Margin = new Padding(3, 2, 3, 2);
             pnlTotalEmployees.Name = "pnlTotalEmployees";
-            pnlTotalEmployees.Size = new Size(220, 120);
+            pnlTotalEmployees.Size = new Size(192, 90);
             pnlTotalEmployees.TabIndex = 2;
             // 
             // lblTotalEmployeesValue
@@ -403,9 +418,9 @@
             lblTotalEmployeesValue.BackColor = Color.Transparent;
             lblTotalEmployeesValue.Font = new Font("Segoe UI", 25.8000011F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblTotalEmployeesValue.ForeColor = Color.FromArgb(181, 31, 50);
-            lblTotalEmployeesValue.Location = new Point(15, 45);
+            lblTotalEmployeesValue.Location = new Point(13, 34);
             lblTotalEmployeesValue.Name = "lblTotalEmployeesValue";
-            lblTotalEmployeesValue.Size = new Size(50, 60);
+            lblTotalEmployeesValue.Size = new Size(40, 47);
             lblTotalEmployeesValue.TabIndex = 1;
             lblTotalEmployeesValue.Text = "0";
             // 
@@ -414,9 +429,9 @@
             lblTotalEmployeesTitle.AutoSize = true;
             lblTotalEmployeesTitle.Font = new Font("Segoe UI", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblTotalEmployeesTitle.ForeColor = Color.FromArgb(52, 58, 64);
-            lblTotalEmployeesTitle.Location = new Point(15, 15);
+            lblTotalEmployeesTitle.Location = new Point(13, 11);
             lblTotalEmployeesTitle.Name = "lblTotalEmployeesTitle";
-            lblTotalEmployeesTitle.Size = new Size(139, 23);
+            lblTotalEmployeesTitle.Size = new Size(118, 19);
             lblTotalEmployeesTitle.TabIndex = 0;
             lblTotalEmployeesTitle.Text = "Total Employees";
             // 
@@ -425,9 +440,9 @@
             lblWelcome.AutoSize = true;
             lblWelcome.Font = new Font("Segoe UI", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
             lblWelcome.ForeColor = Color.FromArgb(112, 38, 51);
-            lblWelcome.Location = new Point(30, 75);
+            lblWelcome.Location = new Point(26, 56);
             lblWelcome.Name = "lblWelcome";
-            lblWelcome.Size = new Size(328, 25);
+            lblWelcome.Size = new Size(276, 20);
             lblWelcome.TabIndex = 1;
             lblWelcome.Text = "Welcome to MaplePay Payroll Calculator";
             // 
@@ -436,21 +451,22 @@
             lblDashboardTitle.AutoSize = true;
             lblDashboardTitle.Font = new Font("Segoe UI", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblDashboardTitle.ForeColor = Color.FromArgb(52, 58, 64);
-            lblDashboardTitle.Location = new Point(30, 25);
+            lblDashboardTitle.Location = new Point(26, 19);
             lblDashboardTitle.Name = "lblDashboardTitle";
-            lblDashboardTitle.Size = new Size(171, 41);
+            lblDashboardTitle.Size = new Size(138, 32);
             lblDashboardTitle.TabIndex = 0;
             lblDashboardTitle.Text = "Dashboard";
             // 
             // frmMain
             // 
-            AutoScaleDimensions = new SizeF(8F, 20F);
+            AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.WhiteSmoke;
-            ClientSize = new Size(1082, 653);
+            ClientSize = new Size(1084, 741);
             Controls.Add(pnlMain);
             Controls.Add(pnlSidebar);
-            MinimumSize = new Size(900, 600);
+            Margin = new Padding(3, 2, 3, 2);
+            MinimumSize = new Size(790, 460);
             Name = "frmMain";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "MaplePay - Payroll Calculator";

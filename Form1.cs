@@ -131,8 +131,8 @@ namespace MaplePay
 
         private void btnPayroll_Click(object sender, EventArgs e)
         {
-            frmEmployees employeesForm = new frmEmployees();
-            employeesForm.Show();
+            frmPayroll payrollForm = new frmPayroll();
+            payrollForm.Show();
         }
     }
 }
